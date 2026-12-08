@@ -14,9 +14,13 @@ A focused, single-page software engineering portfolio built with React and deplo
 
 ```bash
 cd client
-npm install
+npm ci
 npm start
 ```
+
+Open [http://127.0.0.1:3000/my-portfolio/](http://127.0.0.1:3000/my-portfolio/). The portfolio runs entirely in the browser, and the development server picks up edits automatically.
+
+Run the portfolio smoke test from the repository root with `./run-tests.sh`.
 
 Create a production build with:
 
@@ -35,4 +39,4 @@ In the repository settings, choose **GitHub Actions** as the Pages source. The s
 
 ## Project structure
 
-The public portfolio lives in `client/`. The older Go API remains in `server/` for history, but the deployed portfolio does not depend on it.
+The React entry point and portfolio content live in `client/src/index.js`. Styles are in `client/src/index.css`.

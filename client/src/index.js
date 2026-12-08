@@ -7,7 +7,7 @@ const resumeUrl = "https://drive.google.com/drive/folders/1V8MU6kBot0JBpJD6nqlmA
 const profiles = [
   { label: "GitHub", href: "https://github.com/vaidyasen" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/vaidyasen/" },
-  { label: "LeetCode", href: "https://leetcode.com/u/theNoobKid/" },
+  { label: "LeetCode", href: "https://leetcode.com/u/vaidyasen/" },
   { label: "Resume", href: resumeUrl },
 ];
 
@@ -169,7 +169,6 @@ function App() {
 
       <footer className="footer wrap">
         <span>© {new Date().getFullYear()} Ritik Vaidyasen</span>
-        <span>Built with React. Hosted on GitHub Pages.</span>
       </footer>
     </div>
   );
